@@ -1,0 +1,17 @@
+import { type ClassValue, clsx } from 'clsx'
+import { twMerge } from 'tailwind-merge'
+
+export function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs))
+}
+
+export function formatPrice(amount: number) {
+  return `₹${amount.toFixed(0)}`
+}
+
+export const safeLink = (href: string) => ({
+  href,
+  target: '_blank',
+  rel: 'noreferrer',
+})
+

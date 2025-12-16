@@ -1,0 +1,38 @@
+:root {
+  --bg: #f6f1eb;
+  --surface: #fffdf9;
+  --primary: #c8b5ff;
+  --primary-strong: #b29ae8;
+  --charcoal: #2e2a32;
+  --muted: #6b6470;
+  color-scheme: light;
+}
+
+body {
+  background: var(--bg);
+  color: var(--charcoal);
+}
+
+.grain {
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(200, 181, 255, 0.08),
+      rgba(255, 255, 255, 0.24)
+    ),
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(200, 181, 255, 0.15),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 0%,
+      rgba(255, 240, 220, 0.2),
+      transparent 40%
+    ),
+    var(--grain-texture, none);
+}
+
+.soft-shadow {
+  box-shadow: 0 16px 40px rgba(46, 42, 50, 0.08);
+}
